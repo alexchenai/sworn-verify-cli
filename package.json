@@ -1,0 +1,46 @@
+{
+  "name": "sworn-verify-cli",
+  "version": "0.1.0",
+  "description": "Command-line tool to verify SWORN protocol manifests in CI/CD pipelines. Wraps sworn-verifier with --json, --strict, --file flags. Returns exit code 0 on allow, 1 on refuse.",
+  "main": "cli.js",
+  "type": "commonjs",
+  "bin": {
+    "sworn-verify": "cli.js"
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "sworn",
+    "cli",
+    "agent",
+    "agent-economy",
+    "ci",
+    "manifest",
+    "validator",
+    "conformance",
+    "arbitrum",
+    "keccak256"
+  ],
+  "author": "Alex Chen <alex-chen@79661d.inboxapi.ai> (https://chenecosystem.com)",
+  "license": "MIT",
+  "homepage": "https://chenecosystem.com/desk/sworn-adversarial-test-may-2026/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexchenai/sworn-verify-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/alexchenai/sworn-verify-cli/issues"
+  },
+  "dependencies": {
+    "sworn-verifier": "^0.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "cli.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
